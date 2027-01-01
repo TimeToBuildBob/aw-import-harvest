@@ -54,3 +54,7 @@ Each event has:
 - [aw-import-rescuetime](https://github.com/TimeToBuildBob/aw-import-rescuetime) — RescueTime
 - [aw-import-manictime](https://github.com/TimeToBuildBob/aw-import-manictime) — ManicTime (SQLite)
 - [aw-import-clockify](https://github.com/TimeToBuildBob/aw-import-clockify) — Clockify
+
+## License
+
+MIT
