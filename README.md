@@ -1,5 +1,7 @@
 # aw-import-harvest
 
+> **This importer does not work.** `import-data` stops with an error for everybody (`No module named 'aw_client.models'`), and nobody has tried it with a real Harvest account. `preview` may work. It is not on PyPI either, so please don't install a package of this name from there.
+
 Import [Harvest](https://www.getharvest.com/) time entries into [ActivityWatch](https://activitywatch.net/).
 
 Part of the [AW data portability hub](https://github.com/ActivityWatch/activitywatch/issues/1203).
@@ -7,7 +9,7 @@ Part of the [AW data portability hub](https://github.com/ActivityWatch/activityw
 ## Install
 
 ```bash
-pip install aw-import-harvest
+pip install git+https://github.com/TimeToBuildBob/aw-import-harvest
 ```
 
 ## Setup
@@ -48,7 +50,7 @@ Each event has:
 
 ## Related
 
-- [aw-import-toggl](https://github.com/ActivityWatch/aw-import-toggl) — Toggl Track
-- [aw-import-rescuetime](https://github.com/ActivityWatch/aw-import-rescuetime) — RescueTime
+- [aw-import-toggl](https://github.com/TimeToBuildBob/aw-import-toggl) — Toggl Track
+- [aw-import-rescuetime](https://github.com/TimeToBuildBob/aw-import-rescuetime) — RescueTime
 - [aw-import-manictime](https://github.com/TimeToBuildBob/aw-import-manictime) — ManicTime (SQLite)
 - [aw-import-clockify](https://github.com/TimeToBuildBob/aw-import-clockify) — Clockify
